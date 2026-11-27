@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*.pth
+*.sqlite3
+*.sqlite3-*
+datasets_original/
+data/raw/
+data/prepared/train/
+data/prepared/val/
+data/prepared/test/
+
+# Old UI versions
+app_backup.py
+app_pro.py
+app_studio_updated.py
+app_botanical.py
+app_premium.py
+app_before_studio.py
+
+# Local data and private history
+*.db
+*.db-*
+*.sqlite
+*.pdf
+*.env
+.env*
+.streamlit/secrets.toml
+
+# Dataset and model weights
+models/
+data/
+FruitDisease_Test_50/

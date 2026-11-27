@@ -1,0 +1,196 @@
+{
+  "Banana___Cordana": {
+    "precision": 0.9866666666666667,
+    "recall": 0.9736842105263158,
+    "f1-score": 0.9801324503311258,
+    "support": 76.0
+  },
+  "Banana___Sigatoka": {
+    "precision": 0.9814814814814815,
+    "recall": 0.9724770642201835,
+    "f1-score": 0.9769585253456221,
+    "support": 109.0
+  },
+  "Banana___healthy": {
+    "precision": 0.9534883720930233,
+    "recall": 1.0,
+    "f1-score": 0.9761904761904762,
+    "support": 82.0
+  },
+  "Durian___Algal": {
+    "precision": 0.9848484848484849,
+    "recall": 0.9701492537313433,
+    "f1-score": 0.9774436090225563,
+    "support": 67.0
+  },
+  "Durian___Blight": {
+    "precision": 0.8909090909090909,
+    "recall": 0.7424242424242424,
+    "f1-score": 0.8099173553719008,
+    "support": 66.0
+  },
+  "Durian___Colletotrichum": {
+    "precision": 0.8928571428571429,
+    "recall": 0.847457627118644,
+    "f1-score": 0.8695652173913043,
+    "support": 59.0
+  },
+  "Durian___Phomopsis": {
+    "precision": 0.8732394366197183,
+    "recall": 0.9841269841269841,
+    "f1-score": 0.9253731343283582,
+    "support": 63.0
+  },
+  "Durian___Rhizoctonia": {
+    "precision": 0.6941176470588235,
+    "recall": 0.9672131147540983,
+    "f1-score": 0.8082191780821918,
+    "support": 61.0
+  },
+  "Durian___healthy": {
+    "precision": 0.9245283018867925,
+    "recall": 0.6712328767123288,
+    "f1-score": 0.7777777777777778,
+    "support": 73.0
+  },
+  "Guava___Anthracnose": {
+    "precision": 0.8181818181818182,
+    "recall": 0.75,
+    "f1-score": 0.782608695652174,
+    "support": 36.0
+  },
+  "Guava___Canker": {
+    "precision": 0.8928571428571429,
+    "recall": 0.8620689655172413,
+    "f1-score": 0.8771929824561403,
+    "support": 29.0
+  },
+  "Guava___Dot": {
+    "precision": 0.782608695652174,
+    "recall": 0.5806451612903226,
+    "f1-score": 0.6666666666666666,
+    "support": 31.0
+  },
+  "Guava___Rust": {
+    "precision": 0.9523809523809523,
+    "recall": 0.8333333333333334,
+    "f1-score": 0.8888888888888888,
+    "support": 24.0
+  },
+  "Guava___healthy": {
+    "precision": 0.9257425742574258,
+    "recall": 1.0,
+    "f1-score": 0.961439588688946,
+    "support": 187.0
+  },
+  "Mango___Anthracnose": {
+    "precision": 0.9863013698630136,
+    "recall": 0.9863013698630136,
+    "f1-score": 0.9863013698630136,
+    "support": 73.0
+  },
+  "Mango___Bacterial_canker": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 75.0
+  },
+  "Mango___Cutting_weevil": {
+    "precision": 0.9868421052631579,
+    "recall": 1.0,
+    "f1-score": 0.9933774834437086,
+    "support": 75.0
+  },
+  "Mango___Die_back": {
+    "precision": 0.9866666666666667,
+    "recall": 1.0,
+    "f1-score": 0.9932885906040269,
+    "support": 74.0
+  },
+  "Mango___Gall_midge": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 75.0
+  },
+  "Mango___Powdery_mildew": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 75.0
+  },
+  "Mango___Sooty_mould": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 75.0
+  },
+  "Mango___healthy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 75.0
+  },
+  "Papaya___Anthracnose": {
+    "precision": 0.8518518518518519,
+    "recall": 0.8846153846153846,
+    "f1-score": 0.8679245283018868,
+    "support": 26.0
+  },
+  "Papaya___Bacterial_spot": {
+    "precision": 0.90625,
+    "recall": 0.9666666666666667,
+    "f1-score": 0.9354838709677419,
+    "support": 30.0
+  },
+  "Papaya___Curl": {
+    "precision": 0.911504424778761,
+    "recall": 0.944954128440367,
+    "f1-score": 0.9279279279279279,
+    "support": 109.0
+  },
+  "Papaya___Mealybug": {
+    "precision": 0.9629629629629629,
+    "recall": 0.9629629629629629,
+    "f1-score": 0.9629629629629629,
+    "support": 27.0
+  },
+  "Papaya___Mite_damage": {
+    "precision": 0.9733333333333334,
+    "recall": 0.9240506329113924,
+    "f1-score": 0.948051948051948,
+    "support": 79.0
+  },
+  "Papaya___Mosaic": {
+    "precision": 0.9,
+    "recall": 0.8076923076923077,
+    "f1-score": 0.8513513513513513,
+    "support": 78.0
+  },
+  "Papaya___Ringspot": {
+    "precision": 0.9861111111111112,
+    "recall": 0.922077922077922,
+    "f1-score": 0.9530201342281879,
+    "support": 77.0
+  },
+  "Papaya___healthy": {
+    "precision": 0.8695652173913043,
+    "recall": 0.963855421686747,
+    "f1-score": 0.9142857142857143,
+    "support": 83.0
+  },
+  "accuracy": 0.9362010633156114,
+  "macro avg": {
+    "precision": 0.9291765616990966,
+    "recall": 0.9172663210223934,
+    "f1-score": 0.9204116809394198,
+    "support": 2069.0
+  },
+  "weighted avg": {
+    "precision": 0.9385967334963434,
+    "recall": 0.9362010633156114,
+    "f1-score": 0.9349464892404128,
+    "support": 2069.0
+  },
+  "crop_accuracy": 0.9975833736104398
+}

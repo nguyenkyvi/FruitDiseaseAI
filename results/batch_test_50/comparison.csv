@@ -1,0 +1,4 @@
+﻿model,n,crop_correct,joint_correct,crop_accuracy,joint_accuracy
+mobilenet,50,50,47,1.0,0.94
+efficientnet,50,50,45,1.0,0.9
+efficientnet_final,50,50,44,1.0,0.88

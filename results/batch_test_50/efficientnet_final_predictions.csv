@@ -1,0 +1,51 @@
+﻿file,true_label,predicted_label,true_crop,true_disease,predicted_crop,predicted_disease,softmax,crop_correct,joint_correct
+Banana/Banana_01.png,Banana___healthy,Banana___healthy,Chuối,Khỏe mạnh,Chuối,Khỏe mạnh,0.9999991655349731,1,1
+Banana/Banana_02.png,Banana___Cordana,Banana___Cordana,Chuối,Đốm lá Cordana,Chuối,Đốm lá Cordana,0.9999998807907104,1,1
+Banana/Banana_03.png,Banana___Cordana,Banana___Cordana,Chuối,Đốm lá Cordana,Chuối,Đốm lá Cordana,0.9999992847442627,1,1
+Banana/Banana_04.png,Banana___Sigatoka,Banana___Sigatoka,Chuối,Đốm lá Sigatoka,Chuối,Đốm lá Sigatoka,0.9999792575836182,1,1
+Banana/Banana_05.png,Banana___Sigatoka,Banana___Sigatoka,Chuối,Đốm lá Sigatoka,Chuối,Đốm lá Sigatoka,0.9999921321868896,1,1
+Banana/Banana_06.png,Banana___Cordana,Banana___Cordana,Chuối,Đốm lá Cordana,Chuối,Đốm lá Cordana,0.9999912977218628,1,1
+Banana/Banana_07.png,Banana___healthy,Banana___healthy,Chuối,Khỏe mạnh,Chuối,Khỏe mạnh,0.9999697208404541,1,1
+Banana/Banana_08.png,Banana___Cordana,Banana___Sigatoka,Chuối,Đốm lá Cordana,Chuối,Đốm lá Sigatoka,0.941526472568512,1,0
+Banana/Banana_09.png,Banana___Sigatoka,Banana___Sigatoka,Chuối,Đốm lá Sigatoka,Chuối,Đốm lá Sigatoka,0.9996781349182129,1,1
+Banana/Banana_10.png,Banana___Sigatoka,Banana___Sigatoka,Chuối,Đốm lá Sigatoka,Chuối,Đốm lá Sigatoka,0.9999709129333496,1,1
+Mango/Mango_01.png,Mango___Die_back,Mango___Die_back,Xoài,Khô cành,Xoài,Khô cành,0.9999988079071045,1,1
+Mango/Mango_02.png,Mango___Anthracnose,Mango___Anthracnose,Xoài,Thán thư,Xoài,Thán thư,0.9999252557754517,1,1
+Mango/Mango_03.png,Mango___Powdery_mildew,Mango___Powdery_mildew,Xoài,Phấn trắng,Xoài,Phấn trắng,1.0,1,1
+Mango/Mango_04.png,Mango___Cutting_weevil,Mango___Cutting_weevil,Xoài,Bọ cắt lá,Xoài,Bọ cắt lá,0.9999986886978149,1,1
+Mango/Mango_05.png,Mango___healthy,Mango___healthy,Xoài,Khỏe mạnh,Xoài,Khỏe mạnh,0.9999996423721313,1,1
+Mango/Mango_06.png,Mango___healthy,Mango___healthy,Xoài,Khỏe mạnh,Xoài,Khỏe mạnh,0.9999960660934448,1,1
+Mango/Mango_07.png,Mango___Bacterial_canker,Mango___Bacterial_canker,Xoài,Loét vi khuẩn,Xoài,Loét vi khuẩn,0.9999992847442627,1,1
+Mango/Mango_08.png,Mango___Powdery_mildew,Mango___Powdery_mildew,Xoài,Phấn trắng,Xoài,Phấn trắng,0.9999970197677612,1,1
+Mango/Mango_09.png,Mango___Sooty_mould,Mango___Sooty_mould,Xoài,Nấm bồ hóng,Xoài,Nấm bồ hóng,1.0,1,1
+Mango/Mango_10.png,Mango___Gall_midge,Mango___Gall_midge,Xoài,Muỗi gây u lá,Xoài,Muỗi gây u lá,0.9999927282333374,1,1
+Papaya/Papaya_01.png,Papaya___Bacterial_spot,Papaya___Bacterial_spot,Đu đủ,Đốm vi khuẩn,Đu đủ,Đốm vi khuẩn,1.0,1,1
+Papaya/Papaya_02.png,Papaya___Mealybug,Papaya___Mealybug,Đu đủ,Rệp sáp,Đu đủ,Rệp sáp,1.0,1,1
+Papaya/Papaya_03.png,Papaya___Anthracnose,Papaya___Bacterial_spot,Đu đủ,Thán thư,Đu đủ,Đốm vi khuẩn,0.9855178594589233,1,0
+Papaya/Papaya_04.png,Papaya___healthy,Papaya___healthy,Đu đủ,Khỏe mạnh,Đu đủ,Khỏe mạnh,0.9990543723106384,1,1
+Papaya/Papaya_05.png,Papaya___Ringspot,Papaya___Ringspot,Đu đủ,Đốm vòng,Đu đủ,Đốm vòng,1.0,1,1
+Papaya/Papaya_06.png,Papaya___Mosaic,Papaya___Mosaic,Đu đủ,Khảm lá,Đu đủ,Khảm lá,1.0,1,1
+Papaya/Papaya_07.png,Papaya___Mite_damage,Papaya___Anthracnose,Đu đủ,Nhện hại,Đu đủ,Thán thư,1.0,1,0
+Papaya/Papaya_08.png,Papaya___healthy,Papaya___healthy,Đu đủ,Khỏe mạnh,Đu đủ,Khỏe mạnh,0.9999624490737915,1,1
+Papaya/Papaya_09.png,Papaya___Curl,Papaya___Curl,Đu đủ,Xoăn lá,Đu đủ,Xoăn lá,1.0,1,1
+Papaya/Papaya_10.png,Papaya___Anthracnose,Papaya___Bacterial_spot,Đu đủ,Thán thư,Đu đủ,Đốm vi khuẩn,0.9104304909706116,1,0
+Guava/Guava_01.png,Guava___Dot,Guava___Anthracnose,Ổi,Đốm lá,Ổi,Thán thư,0.9999998807907104,1,0
+Guava/Guava_02.png,Guava___Rust,Guava___Rust,Ổi,Gỉ sắt,Ổi,Gỉ sắt,0.9999998807907104,1,1
+Guava/Guava_03.png,Guava___Anthracnose,Guava___Anthracnose,Ổi,Thán thư,Ổi,Thán thư,0.9923917651176453,1,1
+Guava/Guava_04.png,Guava___healthy,Guava___healthy,Ổi,Khỏe mạnh,Ổi,Khỏe mạnh,0.9992340803146362,1,1
+Guava/Guava_05.png,Guava___Canker,Guava___Canker,Ổi,Loét,Ổi,Loét,1.0,1,1
+Guava/Guava_06.png,Guava___Rust,Guava___Rust,Ổi,Gỉ sắt,Ổi,Gỉ sắt,1.0,1,1
+Guava/Guava_07.png,Guava___healthy,Guava___healthy,Ổi,Khỏe mạnh,Ổi,Khỏe mạnh,0.999997615814209,1,1
+Guava/Guava_08.png,Guava___Dot,Guava___Anthracnose,Ổi,Đốm lá,Ổi,Thán thư,0.8318864107131958,1,0
+Guava/Guava_09.png,Guava___Canker,Guava___Canker,Ổi,Loét,Ổi,Loét,1.0,1,1
+Guava/Guava_10.png,Guava___Anthracnose,Guava___Anthracnose,Ổi,Thán thư,Ổi,Thán thư,1.0,1,1
+Durian/Durian_01.png,Durian___Colletotrichum,Durian___Colletotrichum,Sầu riêng,Bệnh Colletotrichum,Sầu riêng,Bệnh Colletotrichum,0.6371937990188599,1,1
+Durian/Durian_02.png,Durian___healthy,Durian___healthy,Sầu riêng,Khỏe mạnh,Sầu riêng,Khỏe mạnh,0.9999961853027344,1,1
+Durian/Durian_03.png,Durian___Algal,Durian___Algal,Sầu riêng,Đốm rong,Sầu riêng,Đốm rong,0.9999929666519165,1,1
+Durian/Durian_04.png,Durian___healthy,Durian___healthy,Sầu riêng,Khỏe mạnh,Sầu riêng,Khỏe mạnh,0.9999971389770508,1,1
+Durian/Durian_05.png,Durian___Phomopsis,Durian___Phomopsis,Sầu riêng,Bệnh Phomopsis,Sầu riêng,Bệnh Phomopsis,1.0,1,1
+Durian/Durian_06.png,Durian___Phomopsis,Durian___Phomopsis,Sầu riêng,Bệnh Phomopsis,Sầu riêng,Bệnh Phomopsis,1.0,1,1
+Durian/Durian_07.png,Durian___Blight,Durian___Blight,Sầu riêng,Cháy lá,Sầu riêng,Cháy lá,0.9999872446060181,1,1
+Durian/Durian_08.png,Durian___Rhizoctonia,Durian___Rhizoctonia,Sầu riêng,Bệnh Rhizoctonia,Sầu riêng,Bệnh Rhizoctonia,0.9999994039535522,1,1
+Durian/Durian_09.png,Durian___Colletotrichum,Durian___Colletotrichum,Sầu riêng,Bệnh Colletotrichum,Sầu riêng,Bệnh Colletotrichum,0.9994320273399353,1,1
+Durian/Durian_10.png,Durian___Rhizoctonia,Durian___Rhizoctonia,Sầu riêng,Bệnh Rhizoctonia,Sầu riêng,Bệnh Rhizoctonia,0.9999781847000122,1,1

@@ -1,0 +1,18 @@
+{
+  "models": [
+    "mobilenet",
+    "efficientnet",
+    "efficientnet_final"
+  ],
+  "weights": [
+    0.2,
+    0.4,
+    0.4
+  ],
+  "selection": "validation macro F1",
+  "validation": {
+    "joint_accuracy": 0.9698882952889752,
+    "crop_accuracy": 0.9990286546867412,
+    "macro_f1": 0.9600408330852177
+  }
+}

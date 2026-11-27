@@ -1,0 +1,137 @@
+[
+  {
+    "model": "mobilenet",
+    "n": 50,
+    "crop_correct": 50,
+    "joint_correct": 47,
+    "crop_accuracy": 1.0,
+    "joint_accuracy": 0.94,
+    "per_crop": {
+      "Chuối": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 10,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 1.0
+      },
+      "Xoài": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 10,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 1.0
+      },
+      "Đu đủ": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 9,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.9
+      },
+      "Ổi": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 9,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.9
+      },
+      "Sầu riêng": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 9,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.9
+      }
+    }
+  },
+  {
+    "model": "efficientnet",
+    "n": 50,
+    "crop_correct": 50,
+    "joint_correct": 45,
+    "crop_accuracy": 1.0,
+    "joint_accuracy": 0.9,
+    "per_crop": {
+      "Chuối": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 9,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.9
+      },
+      "Xoài": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 10,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 1.0
+      },
+      "Đu đủ": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 7,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.7
+      },
+      "Ổi": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 9,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.9
+      },
+      "Sầu riêng": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 10,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "efficientnet_final",
+    "n": 50,
+    "crop_correct": 50,
+    "joint_correct": 44,
+    "crop_accuracy": 1.0,
+    "joint_accuracy": 0.88,
+    "per_crop": {
+      "Chuối": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 9,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.9
+      },
+      "Xoài": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 10,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 1.0
+      },
+      "Đu đủ": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 7,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.7
+      },
+      "Ổi": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 8,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 0.8
+      },
+      "Sầu riêng": {
+        "n": 10,
+        "crop_correct": 10,
+        "joint_correct": 10,
+        "crop_accuracy": 1.0,
+        "joint_accuracy": 1.0
+      }
+    }
+  }
+]
